@@ -38,6 +38,10 @@ The hardware version 1.0 is working fine after patching. Ordering new hardware (
 * The unit goes into a temporary reboot loop during some songs until the start of the next song.  It might have something to do with illegal characters being shown on the display or simply a song text that is too long and causes buffer overruns.  To be investigated.
 * The original rotary encoder library worked better.  The current one sometimes misses steps.
 
+# Improvements
+## Advert blocking
+* To mute the adverts at power on, the radio should be muted up until 10 s after the song title has been received.  The radio should also be muted upon receiving "adbreak" as song title.
+
 # Why web radio instead of DAB+?
 * DAB+ is limited to local radio stations. Web radio gives access to radio stations from all over the world.
 * DAB+ reception quality is not great indoors. The radio must be located near a window and the antenna must be fully extended.
